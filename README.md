@@ -238,4 +238,4 @@ pytest --cov=app         # With coverage
 
 ## 🤝 Contributing
 
-Contributions welcome! Please:
+Contributions welcome!
