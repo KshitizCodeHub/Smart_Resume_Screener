@@ -13,8 +13,7 @@ Transform your recruitment process with cutting-edge AI technology that understa
 [![LangChain](https://img.shields.io/badge/LangChain-0.2.16-121212?style=for-the-badge)](https://www.langchain.com/)
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
-[![GitHub Stars](https://img.shields.io/github/stars/KshitizCodeHub/Smart-Resume-Screener?style=social)](https://github.com/KshitizCodeHub/Smart-Resume-Screener/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/KshitizCodeHub/Smart_Resume_Screener?style=social)](https://github.com/KshitizCodeHub/Smart_Resume_Screener/stargazers)
 
 [🚀 Quick Start](#installation) • [✨ Features](#-key-features) • [📚 API Docs](#-api-endpoints) • [🎨 Screenshots](#-demo)
 
@@ -64,7 +63,7 @@ https://github.com/user-attachments/assets/ea0b34bb-5886-45c3-a440-4c1994d4e296
 ### 🏗️ **Technical Highlights**
 
 - **Async FastAPI** with Motor for MongoDB operations
-- **LangChain 0.2.16** for LLM orchestration  
+- **LangChain 0.2.16** for LLM orchestration
 - **Pydantic validation** ensuring data integrity
 - **Enhanced prompts** with few-shot learning
 - **Auto-retry logic** for reliable AI responses
@@ -109,8 +108,8 @@ graph LR
 
 ```bash
 # Clone repository
-git clone https://github.com/KshitizCodeHub/Smart-Resume-Screener.git
-cd Smart-Resume-Screener
+git clone https://github.com/KshitizCodeHub/Smart_Resume_Screener.git
+cd Smart_Resume_Screener
 
 # Install dependencies
 pip install -r requirements.txt
@@ -126,7 +125,7 @@ uvicorn app.main:app --reload
 **Access:** http://localhost:8000 | **API Docs:** http://localhost:8000/docs
 
 <details>
-<summary><b>� Environment Configuration</b></summary>
+<summary><b>⚙️ Environment Configuration</b></summary>
 
 ```env
 MONGODB_URL=mongodb://localhost:27017
@@ -179,7 +178,7 @@ graph TD
 **Interactive Docs:** http://localhost:8000/docs
 
 <details>
-<summary><b>� API Usage Examples</b></summary>
+<summary><b>🔌 API Usage Examples</b></summary>
 
 **Upload Resume:**
 ```bash
@@ -201,7 +200,7 @@ curl -X POST "http://localhost:8000/api/match" \
 ## 🏗️ Project Structure
 
 ```
-Smart-Resume-Screener/
+Smart_Resume_Screener/
 ├── app/
 │   ├── main.py                     # FastAPI entry point
 │   ├── config.py                   # Configuration
